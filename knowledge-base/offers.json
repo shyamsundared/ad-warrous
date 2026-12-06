@@ -1,0 +1,47 @@
+[
+  {
+    "id": "off-winter-apr",
+    "title": "Winter Ride Now financing: 2.99% APR for 60 months",
+    "type": "financing",
+    "modelIds": ["th-atv-570", "th-sxs-1000"],
+    "apr": 2.99,
+    "termMonths": 60,
+    "validFrom": "2026-12-01",
+    "validTo": "2027-01-15",
+    "disclaimer": "2.99% APR for 60 months on approved credit on new Trailhawk ATV and side-by-side models. Not all buyers qualify. Offer ends 01/15/2027. See Summit Ridge Powersports for details.",
+    "shortDisclaimer": "On approved credit. Ends 1/15/27."
+  },
+  {
+    "id": "off-snow-rebate",
+    "title": "$750 early-season rebate on the Northline Glacier 850",
+    "type": "rebate",
+    "modelIds": ["nl-snow-850"],
+    "amount": 750,
+    "validFrom": "2026-11-15",
+    "validTo": "2026-12-31",
+    "disclaimer": "$750 rebate applied at purchase on new, in-stock Northline Glacier 850 units. Offer ends 12/31/2026. See Summit Ridge Powersports for details.",
+    "shortDisclaimer": "In-stock units. Ends 12/31/26."
+  },
+  {
+    "id": "off-service-winterize",
+    "title": "Winterization service special: $129",
+    "type": "service",
+    "modelIds": [],
+    "amount": 129,
+    "validFrom": "2026-10-01",
+    "validTo": "2026-12-31",
+    "disclaimer": "$129 winterization covers fuel stabilizer, battery tender check and fluid inspection for one unit. Parts extra. Ends 12/31/2026.",
+    "shortDisclaimer": "Parts extra. Ends 12/31/26."
+  },
+  {
+    "id": "off-black-friday",
+    "title": "$1,000 off the Ridgeback XP 1000 (Black Friday)",
+    "type": "rebate",
+    "modelIds": ["th-sxs-1000"],
+    "amount": 1000,
+    "validFrom": "2026-11-20",
+    "validTo": "2026-11-30",
+    "disclaimer": "$1,000 off MSRP on new Ridgeback XP 1000. Ended 11/30/2026.",
+    "shortDisclaimer": "Ended 11/30/26."
+  }
+]

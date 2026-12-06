@@ -1,0 +1,11 @@
+[
+  {
+    "id": "L-seed-1",
+    "round": 0,
+    "insight": "Search ads that name the specific model beat generic category ads (\"ATV sale\") on cost per lead.",
+    "evidence": "Spring 2026 campaign: model-named search ads $24 CPL vs $37 for generic (12 ads, 41 days).",
+    "feature": "names_model",
+    "direction": "positive",
+    "createdAt": "2026-05-30T00:00:00.000Z"
+  }
+]

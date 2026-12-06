@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "label": "Meta (Facebook / Instagram feed)",
+    "headlineMax": 40,
+    "primaryTextMax": 300,
+    "primaryTextTruncateAt": 125,
+    "descriptionMax": 30,
+    "ctas": ["Get Offer", "Shop Now", "Book Now", "Learn More", "Apply Now"],
+    "notes": "Primary text over 125 characters gets cut off in the feed behind 'See more'. Put the hook first."
+  },
+  "google_search": {
+    "label": "Google Search (responsive search ad)",
+    "headlineMax": 30,
+    "primaryTextMax": 0,
+    "primaryTextTruncateAt": 0,
+    "descriptionMax": 90,
+    "ctas": ["Get Offer", "Shop Now", "Book Now", "Learn More"],
+    "notes": "No primary text. Headline 30 chars, description 90 chars. The disclaimer goes on the landing page and in a callout."
+  }
+}

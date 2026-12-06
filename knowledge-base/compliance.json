@@ -1,0 +1,67 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "name": "Channel character limits",
+      "description": "Headline, primary text and description must fit the channel's limits in channels.json."
+    },
+    {
+      "id": "R2",
+      "name": "Offer disclaimer",
+      "description": "Any offer claim (APR, financing, rebate amount or service price) must carry that offer's disclaimer word for word on Meta, or its short disclaimer on Google Search.",
+      "triggers": [
+        "apr",
+        "financing",
+        "finance",
+        "/mo",
+        "per month",
+        "monthly payment"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "Price and rate accuracy",
+      "description": "Every dollar amount and percentage in the copy must match a current offer or an inventory MSRP."
+    },
+    {
+      "id": "R4",
+      "name": "Active offers only",
+      "description": "Only reference offers that are active on the launch date."
+    },
+    {
+      "id": "R5",
+      "name": "Banned phrases",
+      "description": "Phrases that create legal or brand risk.",
+      "phrases": [
+        "guaranteed approval",
+        "no credit check",
+        "lowest price",
+        "best price in town",
+        "cheapest",
+        "risk-free",
+        "unbeatable",
+        "insane deal"
+      ]
+    },
+    {
+      "id": "R6",
+      "name": "Off-road safety line",
+      "description": "Ads featuring ATVs or side-by-sides must carry the safety line in the disclaimer.",
+      "categories": [
+        "atv",
+        "side-by-side"
+      ],
+      "text": "Always wear a helmet and protective gear. Never ride on paved roads."
+    },
+    {
+      "id": "R7",
+      "name": "In-stock models only",
+      "description": "Only advertise models with inventory on hand."
+    },
+    {
+      "id": "R8",
+      "name": "Grounded in the knowledge base",
+      "description": "Every creative must cite at least one knowledge-base source it relied on."
+    }
+  ]
+}

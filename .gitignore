@@ -1,0 +1,4 @@
+node_modules/
+dist/
+knowledge-base/learnings.json
+.env

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "aud-in-market",
+    "name": "In-market off-road shoppers",
+    "definition": "Visited ATV or side-by-side pages on the dealer site in the last 30 days, or searched for ATV/UTV terms. Ages 25-64, within 75 miles.",
+    "motivations": ["weekend trail riding", "hunting season access", "getting the family outdoors"],
+    "objections": ["monthly payment", "not sure which model fits"],
+    "keywords": ["trail", "weekend", "hunting", "payment", "family"]
+  },
+  {
+    "id": "aud-snow",
+    "name": "Snowmobile riders",
+    "definition": "Snowmobile club members and people who engaged with snowmobile content this season. Northern counties only.",
+    "motivations": ["first snowfall", "trail season opening", "riding with the club"],
+    "objections": ["waiting for a better deal", "older sled still runs"],
+    "keywords": ["snow", "trail season", "club", "first ride"]
+  },
+  {
+    "id": "aud-owners-service",
+    "name": "Current owners due for service",
+    "definition": "CRM customers whose unit is 1+ years old and has not had service in 10+ months.",
+    "motivations": ["protecting their machine", "starting next season without problems"],
+    "objections": ["can do it myself", "shop is busy"],
+    "keywords": ["protect", "storage", "spring", "battery"]
+  },
+  {
+    "id": "aud-farm",
+    "name": "Farm and ranch utility buyers",
+    "definition": "Rural zip codes, interest in farming, ranching and land management.",
+    "motivations": ["hauling and towing", "checking fences and livestock", "reliable work machine"],
+    "objections": ["price", "durability"],
+    "keywords": ["towing", "chores", "work", "ranch"]
+  }
+]

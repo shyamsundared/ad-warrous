@@ -1,0 +1,38 @@
+[
+  {
+    "id": "th-atv-570",
+    "model": "Trailhawk 570 Sport",
+    "category": "atv",
+    "msrp": 8499,
+    "inStock": 6,
+    "highlights": ["567cc single-cylinder", "on-demand AWD", "1,350 lb towing", "electronic power steering"],
+    "useCases": ["trail riding", "hunting", "farm chores"]
+  },
+  {
+    "id": "th-sxs-1000",
+    "model": "Trailhawk Ridgeback XP 1000",
+    "category": "side-by-side",
+    "msrp": 21999,
+    "inStock": 3,
+    "highlights": ["999cc twin, 110 hp", "3-seat cab", "14 in. ground clearance", "factory roof and windshield"],
+    "useCases": ["family trail days", "hunting camp", "ranch work"]
+  },
+  {
+    "id": "nl-snow-850",
+    "model": "Northline Glacier 850",
+    "category": "snowmobile",
+    "msrp": 14299,
+    "inStock": 4,
+    "highlights": ["849cc two-stroke", "137 in. track", "push-button electric start", "heated grips"],
+    "useCases": ["trail riding", "first snowfall", "club rides"]
+  },
+  {
+    "id": "nl-dirt-300",
+    "model": "Northline Vanta 300",
+    "category": "dirt-bike",
+    "msrp": 6299,
+    "inStock": 0,
+    "highlights": ["292cc four-stroke", "electric start", "beginner-friendly seat height"],
+    "useCases": ["single-track trails", "learning to ride"]
+  }
+]

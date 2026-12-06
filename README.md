@@ -1,3 +1,8 @@
+<img width="1106" height="782" alt="Screenshot 2026-12-07 at 5 05 06 AM" src="https://github.com/user-attachments/assets/6b6e865f-77bd-4b37-bc4a-dc9362a3f1a5" />
+
+
+
+
 # Ad Engine
 
 A working prototype of **knowledge base → automated ad creatives → compliance → launch → learning loop**, built for a dealership marketing context (automotive / powersports).
